@@ -103,4 +103,20 @@ npx tsc --noEmit
 
 ## Capturas de Pantalla
 
-> 💡 *Espacio reservado para capturas del Dashboard por rol, Agenda/Recepción, Pantalla Kiosco, Chat en vivo, Cronograma Gantt (`/mi-equipo`) y Cartera VIP (`/clientes`).*
+### Dashboard Operativo por Rol (`/`)
+![Dashboard Operativo](docs/screenshots/dashboard.png)
+
+### Recepción y Ruleta Round-Robin (`/recepcion`)
+![Recepción y Ruleta](docs/screenshots/recepcion.png)
+
+### Agenda y Control de Empalmes (`/agenda`)
+![Agenda de Citas](docs/screenshots/agenda.png)
+
+### Mi Equipo — Cronograma Gantt (`/mi-equipo`)
+![Mi Equipo Gantt](docs/screenshots/mi-equipo.png)
+
+### Cartera de Clientes VIP (`/clientes`)
+![Cartera de Clientes](docs/screenshots/clientes.png)
+
+### Pantalla Kiosco en Vivo (`/pantalla-sala`)
+![Pantalla Kiosco](docs/screenshots/kiosco.png)
