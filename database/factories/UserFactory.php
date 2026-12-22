@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Domains\Core\Enums\UserRole;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Facades\Hash;
@@ -29,6 +30,9 @@ class UserFactory extends Factory
             'email' => fake()->unique()->safeEmail(),
             'email_verified_at' => now(),
             'password' => static::$password ??= Hash::make('password'),
+            'role' => UserRole::Collaborator,
+            'is_active' => true,
+            'vacation_days_balance' => 12,
             'remember_token' => Str::random(10),
         ];
     }
@@ -41,5 +45,40 @@ class UserFactory extends Factory
         return $this->state(fn (array $attributes) => [
             'email_verified_at' => null,
         ]);
+    }
+
+    public function withRole(UserRole $role): static
+    {
+        return $this->state(fn () => ['role' => $role]);
+    }
+
+    public function superAdmin(): static
+    {
+        return $this->withRole(UserRole::SuperAdmin);
+    }
+
+    public function hrAdmin(): static
+    {
+        return $this->withRole(UserRole::HrAdmin);
+    }
+
+    public function teamLead(): static
+    {
+        return $this->withRole(UserRole::TeamLead);
+    }
+
+    public function collaborator(): static
+    {
+        return $this->withRole(UserRole::Collaborator);
+    }
+
+    public function reception(): static
+    {
+        return $this->withRole(UserRole::Reception);
+    }
+
+    public function inactive(): static
+    {
+        return $this->state(fn () => ['is_active' => false]);
     }
 }
