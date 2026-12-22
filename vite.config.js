@@ -17,7 +17,9 @@ export default defineConfig({
             host: 'localhost',
         },
         watch: {
-            ignored: ['**/storage/framework/views/**'],
+            usePolling: true,
+            interval: 300,
+            ignored: ['**/storage/framework/views/**', '**/vendor/**'],
         },
     },
 });

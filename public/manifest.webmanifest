@@ -1,0 +1,20 @@
+{
+    "name": "Intranet v2",
+    "short_name": "Intranet",
+    "description": "Plataforma interna modular para gestión organizacional, agenda, recepción y operaciones.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#f8fafc",
+    "theme_color": "#0f172a",
+    "lang": "es-MX",
+    "icons": [
+        {
+            "src": "/icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
