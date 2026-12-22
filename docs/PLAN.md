@@ -19,6 +19,8 @@ Cada dominio encapsula sus propios Modelos, Actions/Services, Policies, Events y
 - `OperacionesRRHH`: Vacaciones y permisos, Viáticos y comprobación, Disposición de autos (flotilla).
 - `Documentos`: Repositorio documental con carpetas, permisos y versionado.
 - `Reportes`: Importación CSV/Excel, métricas en vivo, exportación PDF/Excel.
+- `Proyectos`: Gestión de proyectos, actividades, metas/hitos y cronograma Gantt por equipo (`Mi Equipo`).
+- `Clientes`: Cartera de clientes, nivel de trato (`VIP`, `Corporativo`, etc.), preferencias de atención y recordatorios de cumpleaños/aniversarios.
 
 ---
 
@@ -41,3 +43,7 @@ Cada dominio encapsula sus propios Modelos, Actions/Services, Policies, Events y
 - **Etapa 3:** Chat en tiempo real (Reverb) y Empleado del Mes (regla de máximo 3 votos y no votar por tu propio equipo).
 - **Etapa 4:** Vacaciones/Permisos, Viáticos y Disposición de Autos.
 - **Etapa 5:** Repositorio con versiones, Reportes (CSV + gráficas en vivo + PDF/Excel) y pulido final.
+- **Etapa 6:** Rediseño UI/UX y Design System corporativo (`shadcn/ui` + `lucide-react` + `recharts`).
+- **Etapa 7:** Módulo **Mi Equipo** — Proyectos, actividades, hitos/metas y cronograma Gantt por equipo con cruce de vacaciones.
+- **Etapa 8:** Módulo **Cartera de Clientes** — Ficha de clientes, nivel VIP, preferencias de trato especial y alertas de cumpleaños/aniversarios.
+- **Etapa 9:** **Integración Inteligente** — Conexión Clientes ↔ Agenda/Recepción, Home operativo en vivo, buscador global `Ctrl+K`, recordatorios programados y analítica unificada.
